@@ -25,6 +25,6 @@ git add .
 git commit -m "$1" || exit 1
 
 # Push to GitHub
-git push || exit 1
+git push origin HEAD:main || exit 1
 
 echo "Successfully pushed to GitHub!"
